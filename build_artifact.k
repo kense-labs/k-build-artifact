@@ -1,7 +1,7 @@
 namespace build_artifact;
 
 import std;
-import .internal.core;
+import .internal.build_artifact_core;
 
 struct ArtifactManifest {
     ok:          bool = false,
@@ -18,7 +18,7 @@ fn artifact_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn list_artifacts(name_a: const u8[:], size_a: i64, sum_a: i64, name_b: const u8[:], size_b: i64, sum_b: i64) -> ArtifactManifest {
-    if !core::valid_item(name_a, size_a, sum_a) || !core::valid_item(name_b, size_b, sum_b) {
+    if !build_artifact_core::valid_item(name_a, size_a, sum_a) || !build_artifact_core::valid_item(name_b, size_b, sum_b) {
         return ArtifactManifest { ok: false, rc: 1, .. };
     }
     if name_a == name_b {

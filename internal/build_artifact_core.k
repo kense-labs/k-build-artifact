@@ -1,4 +1,4 @@
-namespace core;
+namespace build_artifact_core;
 
 import std;
 
