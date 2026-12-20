@@ -1,6 +1,6 @@
 # k-build-artifact
 
-K0895 · 发布工件清单 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0895 · 发布工件清单 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 发布工件清单校验器，核验工件非空字节数、非零校验和及名称唯一性，汇总总发布体积。
 
@@ -11,7 +11,7 @@ K0895 · 发布工件清单 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import build_artifact;`：
 
 ```sh
-k add kense-labs/k-build-artifact --version "^0.1.0"
+k add kense-labs/k-build-artifact --version "^0.1.1"
 k lock
 k audit
 ```
