@@ -1,6 +1,6 @@
 package {
     name = "build_artifact"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0895 K 发布工件清单 (开发与运维 / 构建与包管理)"
